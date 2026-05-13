@@ -1,0 +1,19 @@
+<mvc:View
+    controllerName="demo.first.firstproject.controller.App19"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <Page title="Currency Formatter">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Text
+                    id="currencyText"
+                    text="Amount will appear here" />
+
+                <Button
+                    text="Show Amount"
+                    press=".onShowAmount" />
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
