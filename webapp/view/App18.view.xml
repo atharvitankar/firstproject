@@ -2,7 +2,7 @@
     controllerName="demo.first.firstproject.controller.App18"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
-    
+    <App>
     <Page title="Display Formatted Date">
         <content>
             <VBox class="sapUiSmallMargin">
@@ -15,5 +15,5 @@
                     press=".onShowDate" />
             </VBox>
         </content>
-    </Page>
+    </Page></App>
 </mvc:View>

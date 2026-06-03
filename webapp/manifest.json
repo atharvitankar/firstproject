@@ -22,7 +22,7 @@
     "sap.ui5": {
         "flexEnabled": false,
         "rootView": {
-            "viewName": "demo.first.firstproject.view.App15",
+            "viewName": "demo.first.firstproject.view.App18",
             "type": "XML",
             "id": "App"
         },
